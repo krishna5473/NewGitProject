@@ -14,5 +14,10 @@ public class BaseClass {
 	public void testNg() {
 		System.out.println("This is TestNg");
 	}
+		
+	public void cucucmber() {
+		System.out.println("This is Cucucmber");
+	}
+	
 	
 }
