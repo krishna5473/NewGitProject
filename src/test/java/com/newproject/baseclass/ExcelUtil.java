@@ -12,4 +12,9 @@ public class ExcelUtil {
 	public void typescript() {
 		System.out.println("This is Typescript");
 	}
+	
+	public void playwrightTest()
+	{
+		System.out.println("PW Test");
+	}
 }
